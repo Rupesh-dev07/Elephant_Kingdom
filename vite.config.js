@@ -18,7 +18,8 @@ function fullReloadOnSave() {
 
 
 export default defineConfig(({ command }) => ({
-  base: command === "build" ? "/S0008/" : "/",
+  // VITE_PUBLIC_BASE overrides the build path (the GitHub Pages demo build uses "./").
+  base: command === "build" ? process.env.VITE_PUBLIC_BASE || "/S0008/" : "/",
   plugins: [react(), fullReloadOnSave()],
   server: {
     host: true,
