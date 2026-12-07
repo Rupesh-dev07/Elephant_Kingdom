@@ -1,0 +1,9 @@
+Level_Up_spine.webp
+size:1384,260
+filter:Linear,Linear
+level_up/Plasma_Point
+bounds:1126,2,256,256
+lightning_spin_000
+bounds:2,59,199,1122
+offsets:0,0,200,1122
+rotate:90

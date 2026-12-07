@@ -1,0 +1,80 @@
+elephant kid2.webp
+size:2014,1885
+filter:Linear,Linear
+00_0031_Layer-31
+bounds:1022,76,223,272
+offsets:15,11,300,300
+00_0032_Layer-28
+bounds:714,456,224,272
+offsets:14,11,300,300
+00_0033_Layer-25
+bounds:1467,79,220,269
+offsets:18,14,300,300
+00_0034_Layer-22
+bounds:1247,76,218,272
+offsets:20,11,300,300
+00_0035_Layer-19
+bounds:464,181,238,272
+offsets:0,11,300,300
+00_0036_Layer-16
+bounds:2,48,300,300
+00_0037_Layer-13
+bounds:474,456,238,272
+offsets:0,11,300,300
+00_0038_Layer-10
+bounds:234,455,238,273
+offsets:0,11,300,300
+00_0039_Layer-7
+bounds:704,216,238,272
+offsets:0,11,300,300
+rotate:90
+Elephant_3 Frame 1
+bounds:2,377,230,351
+Elephant_3 Frame 2
+bounds:1689,120,228,232
+offsets:0,1,228,233
+rotate:90
+Elephant_3 Frame 3
+bounds:533,5,228,174
+Elephant_3 Frame 4
+bounds:304,122,231,141
+offsets:0,0,231,142
+rotate:90
+Elephant_3 Frame 5
+bounds:304,2,227,118
+Elephant_3 Frame 6
+bounds:234,355,228,98
+Glow
+bounds:2,730,1153,1028
+offsets:51,34,1247,1062
+rotate:90
+P1
+bounds:1032,350,911,551
+offsets:1,22,913,573
+St1
+bounds:1945,771,42,44
+offsets:3,22,47,67
+rotate:90
+drop-start
+bounds:940,622,106,86
+offsets:28,0,153,98
+rotate:90
+l-hand-ele_01
+bounds:1945,847,63,54
+offsets:0,0,75,54
+light_1_1
+bounds:763,59,155,151
+offsets:5,7,164,164
+rotate:90
+nice-effect
+bounds:1032,903,980,980
+particles2
+bounds:916,7,207,104
+offsets:1,4,212,116
+rotate:90
+shadow
+bounds:1945,729,40,40
+offsets:8,3,57,45
+star
+bounds:1945,815,64,30
+offsets:0,0,64,31

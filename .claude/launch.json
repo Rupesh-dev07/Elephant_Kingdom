@@ -1,0 +1,66 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "portfolio",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-m", "http.server", "5510", "--directory", "D:/Pixi-New_Games/portfolio"],
+      "port": 5510,
+      "autoPort": false
+    },
+    {
+      "name": "grand-library",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "dev"
+      ],
+      "port": 5171
+    },
+    {
+      "name": "reel-sandbox",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "--prefix",
+        "D:/Pixi-New_Games/Reel_Sandbox",
+        "run",
+        "dev"
+      ],
+      "port": 5180
+    },
+    {
+      "name": "bitmap-fonts",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "tools/bitmap-fonts/server.mjs"
+      ],
+      "port": 5190,
+      "autoPort": false
+    },
+    {
+      "name": "elephant-ui-check",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": [
+        "vite",
+        "--port",
+        "5175",
+        "--strictPort"
+      ],
+      "port": 5175
+    },
+    {
+      "name": "elephant-prod-check",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": [
+        "vite",
+        "preview",
+        "--outDir",
+        "C:/Users/Rupesh/AppData/Local/Temp/claude/568b3eb775c01e15/0531c51a-1875-4992-b768-9cf9e8486678/scratchpad/prod",
+        "--port",
+        "5177",
+        "--strictPort"
+      ],
+      "port": 5177
+    }
+  ]
+}

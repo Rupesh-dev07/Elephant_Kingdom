@@ -1,0 +1,11 @@
+leaf.webp
+size:231,113
+filter:Linear,Linear
+leaf green1
+bounds:2,6,105,115
+offsets:57,0,162,115
+rotate:90
+leaf green2
+bounds:119,2,109,110
+offsets:0,0,110,111
+rotate:90

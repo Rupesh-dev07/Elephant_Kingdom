@@ -1,0 +1,15 @@
+A.webp
+size:180,166
+filter:Linear,Linear
+A
+bounds:2,2,162,144
+offsets:1,1,164,146
+rotate:90
+blik_1
+bounds:148,4,94,13
+offsets:0,1,96,14
+rotate:90
+star
+bounds:148,100,64,30
+offsets:0,0,64,31
+rotate:90

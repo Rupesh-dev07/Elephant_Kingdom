@@ -1,0 +1,21 @@
+info face="ElephantNumbers" size=170 bold=0 italic=0 charset="" unicode=1 stretchH=100 smooth=1 aa=1 padding=0,0,0,0 spacing=8,8
+common lineHeight=157 base=144 scaleW=2048 scaleH=512 pages=1 packed=0
+page id=0 file="ElephantNumbers.webp"
+chars count=16
+char id=48 x=323 y=8 width=147 height=191 xoffset=-28 yoffset=-10 xadvance=92 page=0 chnl=15
+char id=49 x=1377 y=8 width=114 height=189 xoffset=-30 yoffset=-9 xadvance=56 page=0 chnl=15
+char id=50 x=929 y=8 width=145 height=190 xoffset=-30 yoffset=-10 xadvance=87 page=0 chnl=15
+char id=51 x=478 y=8 width=139 height=191 xoffset=-30 yoffset=-10 xadvance=82 page=0 chnl=15
+char id=52 x=164 y=8 width=151 height=192 xoffset=-33 yoffset=-12 xadvance=89 page=0 chnl=15
+char id=53 x=1082 y=8 width=137 height=190 xoffset=-29 yoffset=-9 xadvance=80 page=0 chnl=15
+char id=54 x=625 y=8 width=143 height=191 xoffset=-29 yoffset=-10 xadvance=84 page=0 chnl=15
+char id=55 x=1499 y=8 width=143 height=189 xoffset=-32 yoffset=-9 xadvance=81 page=0 chnl=15
+char id=56 x=776 y=8 width=145 height=191 xoffset=-29 yoffset=-10 xadvance=89 page=0 chnl=15
+char id=57 x=1227 y=8 width=142 height=190 xoffset=-32 yoffset=-10 xadvance=83 page=0 chnl=15
+char id=32 x=0 y=0 width=0 height=0 xoffset=0 yoffset=0 xadvance=37 page=0 chnl=15
+char id=36 x=8 y=8 width=148 height=252 xoffset=-31 yoffset=-41 xadvance=87 page=0 chnl=15
+char id=46 x=110 y=268 width=94 height=96 xoffset=-28 yoffset=85 xadvance=40 page=0 chnl=15
+char id=44 x=8 y=268 width=94 height=119 xoffset=-28 yoffset=85 xadvance=40 page=0 chnl=15
+char id=120 x=1650 y=8 width=150 height=157 xoffset=-32 yoffset=23 xadvance=89 page=0 chnl=15
+char id=43 x=1808 y=8 width=139 height=146 xoffset=-30 yoffset=25 xadvance=81 page=0 chnl=15
+kernings count=0

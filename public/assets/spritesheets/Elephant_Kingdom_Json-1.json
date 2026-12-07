@@ -1,0 +1,53 @@
+{"frames": {
+
+"am-b.png":
+{
+	"frame": {"x":1729,"y":1,"w":847,"h":302},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":847,"h":302},
+	"sourceSize": {"w":847,"h":302}
+},
+"on.png":
+{
+	"frame": {"x":1729,"y":850,"w":274,"h":107},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":274,"h":107},
+	"sourceSize": {"w":274,"h":107}
+},
+"outer (2).png":
+{
+	"frame": {"x":1,"y":980,"w":633,"h":955},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":633,"h":955},
+	"sourceSize": {"w":633,"h":955}
+},
+"Outer-frame.png":
+{
+	"frame": {"x":1,"y":1,"w":1726,"h":977},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":1726,"h":977},
+	"sourceSize": {"w":1726,"h":977}
+},
+"popup.png":
+{
+	"frame": {"x":636,"y":980,"w":1356,"h":938},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":1356,"h":938},
+	"sourceSize": {"w":1356,"h":938}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "Elephant_Kingdom_Json-1.webp",
+	"format": "RGBA8888",
+	"size": {"w":2032,"h":1936},
+	"scale": "1",
+	"related_multi_packs": [ "Elephant_Kingdom_Json-0.json", "Elephant_Kingdom_Json-2.json", "Elephant_Kingdom_Json-3.json" ],
+	"smartupdate": "$TexturePacker:SmartUpdate:9a18ba743acef37876eca791bd516433:fa0400db8c0dfa26e709e5c8682b9936:51fe6456eb5913f6729a4ac3cb8d3d62$"
+}
+}

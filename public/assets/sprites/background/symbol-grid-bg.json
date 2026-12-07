@@ -1,0 +1,16 @@
+{
+  "frames": {
+    "cell-1.png": { "frame": { "x": 216, "y": 43,  "w": 214, "h": 93  }, "rotated": false, "trimmed": false, "spriteSourceSize": { "x": 0, "y": 0, "w": 214, "h": 93  }, "sourceSize": { "w": 214, "h": 93  } },
+    "cell-2.png": { "frame": { "x": 216, "y": 138, "w": 214, "h": 108 }, "rotated": false, "trimmed": false, "spriteSourceSize": { "x": 0, "y": 0, "w": 214, "h": 108 }, "sourceSize": { "w": 214, "h": 108 } },
+    "cell-3.png": { "frame": { "x": 216, "y": 248, "w": 214, "h": 130 }, "rotated": false, "trimmed": false, "spriteSourceSize": { "x": 0, "y": 0, "w": 214, "h": 130 }, "sourceSize": { "w": 214, "h": 130 } },
+    "cell-4.png": { "frame": { "x": 216, "y": 380, "w": 214, "h": 162 }, "rotated": false, "trimmed": false, "spriteSourceSize": { "x": 0, "y": 0, "w": 214, "h": 162 }, "sourceSize": { "w": 214, "h": 162 } },
+    "cell-5.png": { "frame": { "x": 0,   "y": 2,   "w": 214, "h": 215 }, "rotated": false, "trimmed": false, "spriteSourceSize": { "x": 0, "y": 0, "w": 214, "h": 215 }, "sourceSize": { "w": 214, "h": 215 } },
+    "cell-6.png": { "frame": { "x": 0,   "y": 219, "w": 214, "h": 323 }, "rotated": false, "trimmed": false, "spriteSourceSize": { "x": 0, "y": 0, "w": 214, "h": 323 }, "sourceSize": { "w": 214, "h": 323 } }
+  },
+  "meta": {
+    "image": "symbol-grid-bg.png",
+    "format": "RGBA8888",
+    "size": { "w": 432, "h": 542 },
+    "scale": "1"
+  }
+}

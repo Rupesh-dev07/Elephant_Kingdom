@@ -1,0 +1,165 @@
+{"frames": {
+
+"1.png":
+{
+	"frame": {"x":1166,"y":1938,"w":94,"h":97},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":94,"h":97},
+	"sourceSize": {"w":94,"h":97}
+},
+"2.png":
+{
+	"frame": {"x":1067,"y":1938,"w":97,"h":97},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":97,"h":97},
+	"sourceSize": {"w":97,"h":97}
+},
+"200-bg-box.png":
+{
+	"frame": {"x":1687,"y":1,"w":928,"h":306},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":928,"h":306},
+	"sourceSize": {"w":928,"h":306}
+},
+"add-spin.png":
+{
+	"frame": {"x":1262,"y":1938,"w":88,"h":88},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":88,"h":88},
+	"sourceSize": {"w":88,"h":88}
+},
+"amount-box.png":
+{
+	"frame": {"x":426,"y":1900,"w":173,"h":114},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":173,"h":114},
+	"sourceSize": {"w":173,"h":114}
+},
+"border.png":
+{
+	"frame": {"x":1,"y":981,"w":1127,"h":917},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":1127,"h":917},
+	"sourceSize": {"w":1127,"h":917}
+},
+"box.png":
+{
+	"frame": {"x":1765,"y":1693,"w":241,"h":173},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":241,"h":173},
+	"sourceSize": {"w":241,"h":173}
+},
+"Close.png":
+{
+	"frame": {"x":601,"y":1900,"w":120,"h":107},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":120,"h":107},
+	"sourceSize": {"w":120,"h":107}
+},
+"expand.png":
+{
+	"frame": {"x":1940,"y":1693,"w":51,"h":57},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":51,"h":57},
+	"sourceSize": {"w":51,"h":57}
+},
+"game-rules.png":
+{
+	"frame": {"x":1765,"y":931,"w":760,"h":238},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":760,"h":238},
+	"sourceSize": {"w":760,"h":238}
+},
+"minus.png":
+{
+	"frame": {"x":723,"y":1900,"w":110,"h":113},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":110,"h":113},
+	"sourceSize": {"w":110,"h":113}
+},
+"off.png":
+{
+	"frame": {"x":150,"y":1900,"w":274,"h":107},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":274,"h":107},
+	"sourceSize": {"w":274,"h":107}
+},
+"outer.png":
+{
+	"frame": {"x":1130,"y":981,"w":633,"h":955},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":633,"h":955},
+	"sourceSize": {"w":633,"h":955}
+},
+"plus.png":
+{
+	"frame": {"x":838,"y":1900,"w":110,"h":113},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":110,"h":113},
+	"sourceSize": {"w":110,"h":113}
+},
+"rules-outer.png":
+{
+	"frame": {"x":1,"y":1,"w":1684,"h":978},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":1684,"h":978},
+	"sourceSize": {"w":1684,"h":978}
+},
+"sliderup.png":
+{
+	"frame": {"x":953,"y":1900,"w":112,"h":112},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":112,"h":112},
+	"sourceSize": {"w":112,"h":112}
+},
+"spinn1.png":
+{
+	"frame": {"x":1,"y":1900,"w":147,"h":147},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":147,"h":147},
+	"sourceSize": {"w":147,"h":147}
+},
+"turbo-arrow1.png":
+{
+	"frame": {"x":1687,"y":931,"w":29,"h":20},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":29,"h":20},
+	"sourceSize": {"w":29,"h":20}
+},
+"turbo-s-arrow1.png":
+{
+	"frame": {"x":150,"y":2009,"w":29,"h":20},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":29,"h":20},
+	"sourceSize": {"w":29,"h":20}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "Elephant_Kingdom_Json-2.webp",
+	"format": "RGBA8888",
+	"size": {"w":2004,"h":2048},
+	"scale": "1",
+	"related_multi_packs": [ "Elephant_Kingdom_Json-0.json", "Elephant_Kingdom_Json-1.json", "Elephant_Kingdom_Json-3.json" ],
+	"smartupdate": "$TexturePacker:SmartUpdate:9a18ba743acef37876eca791bd516433:fa0400db8c0dfa26e709e5c8682b9936:51fe6456eb5913f6729a4ac3cb8d3d62$"
+}
+}

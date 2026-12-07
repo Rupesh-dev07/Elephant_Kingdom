@@ -1,0 +1,109 @@
+{"frames": {
+
+"arrow1.png":
+{
+	"frame": {"x":1851,"y":1866,"w":99,"h":101},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":99,"h":101},
+	"sourceSize": {"w":99,"h":101}
+},
+"C_txt.png":
+{
+	"frame": {"x":1851,"y":1,"w":1025,"h":131},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":1025,"h":131},
+	"sourceSize": {"w":1025,"h":131}
+},
+"Cong_popup.png":
+{
+	"frame": {"x":1,"y":1,"w":1848,"h":967},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":1848,"h":967},
+	"sourceSize": {"w":1848,"h":967}
+},
+"disable_buttom.png":
+{
+	"frame": {"x":1190,"y":1939,"w":133,"h":59},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":133,"h":59},
+	"sourceSize": {"w":133,"h":59}
+},
+"divi.png":
+{
+	"frame": {"x":611,"y":1939,"w":442,"h":100},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":442,"h":100},
+	"sourceSize": {"w":442,"h":100}
+},
+"free.png":
+{
+	"frame": {"x":1,"y":1939,"w":608,"h":82},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":608,"h":82},
+	"sourceSize": {"w":608,"h":82}
+},
+"popup1.png":
+{
+	"frame": {"x":1,"y":970,"w":1848,"h":967},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":1848,"h":967},
+	"sourceSize": {"w":1848,"h":967}
+},
+"R.png":
+{
+	"frame": {"x":1851,"y":1673,"w":191,"h":191},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":191,"h":191},
+	"sourceSize": {"w":191,"h":191}
+},
+"slider-outer.png":
+{
+	"frame": {"x":1851,"y":1028,"w":643,"h":141},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":643,"h":141},
+	"sourceSize": {"w":643,"h":141}
+},
+"spin-remove.png":
+{
+	"frame": {"x":1325,"y":1939,"w":88,"h":88},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":88,"h":88},
+	"sourceSize": {"w":88,"h":88}
+},
+"spin-turbo-bg.png":
+{
+	"frame": {"x":1055,"y":1939,"w":133,"h":67},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":133,"h":67},
+	"sourceSize": {"w":133,"h":67}
+},
+"Sys_sound_Fx.png":
+{
+	"frame": {"x":1954,"y":1866,"w":140,"h":59},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":140,"h":59},
+	"sourceSize": {"w":140,"h":59}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "Elephant_Kingdom_Json-0.webp",
+	"format": "RGBA8888",
+	"size": {"w":2043,"h":2040},
+	"scale": "1",
+	"related_multi_packs": [ "Elephant_Kingdom_Json-1.json", "Elephant_Kingdom_Json-2.json", "Elephant_Kingdom_Json-3.json" ],
+	"smartupdate": "$TexturePacker:SmartUpdate:9a18ba743acef37876eca791bd516433:fa0400db8c0dfa26e709e5c8682b9936:51fe6456eb5913f6729a4ac3cb8d3d62$"
+}
+}
